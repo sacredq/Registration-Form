@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Registration Form</title>
+        <meta charset="UTF-8">
+        <link rel = "stylesheet" href = "style.css">
+    </head>
+    <body>
+        <div class = "display_box">
+            <div class = "container">
+                <div class = "header">
+                    <h1>Registration</h1>
+                </div>
+
+                <form action = "submit" method = "post">
+                    <div class = "field">
+                        <label for = "Name">Full Name</label>
+                        <input id = "Name" type = "text" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class = "field">
+                        <label for = "Username">Username</label>
+                        <input id = "Username" type = "text" placeholder="Enter your Username" required>      
+                    </div>
+
+                    <div class = "field">
+                        <label for = "Email">Email</label>
+                        <input id = "Email" type = "email" placeholder="Enter your Email" required>      
+                    </div>
+
+                    <div class = "field">
+                        <label for = "Number">Phone Number</label>
+                        <input id = "Number" type = "text" placeholder="Enter your Phone Number" required>      
+                    </div>
+
+
+                    <div class = "field">
+                        <label for = "password">Password</label>
+                        <input id = "password" type = "password" placeholder="Enter your password" required>      
+                    </div>
+
+                    <div class = "field">
+                        <label for = "password">Confirm Password</label>
+                        <input id = "password" type = "password" placeholder="Confirm your password" required>      
+                    </div>
+
+                    <h3>Gender</h3> <br>
+                    <div class = "radio">
+                        <label class = "radio_label">
+                            <input class = "circle" type = "radio" name = "gender" value = "male"> Male
+                        </label>
+
+                        <label class = "radio_label">
+                            <input class = "circle" type = "radio" name = "gender" value = "female"> Female
+                        </label>
+
+                        <label class = "radio_label">
+                            <input class = "circle" type = "radio" name = "gender" value = "prefer not to say"> Other
+                        </label>
+                    </div>
+                </form>
+                <button class = "bt">Register</button>
+            </div>
+        </div>
+    </body>
+</html>

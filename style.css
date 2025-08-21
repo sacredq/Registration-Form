@@ -1,0 +1,68 @@
+*{
+    margin: 0; padding: 0; box-sizing: border;
+    font-family: 'Poppins', sans-serif; 
+}
+body{
+    display: flex; justify-content: center; 
+    margin-top: 10%;
+    color: black;
+    height: 100vh;    
+    background: linear-gradient(135deg, #71b7e6, #9b59b6);
+}
+
+.display_box{
+    padding: 25px 30px; 
+}
+
+.container{
+    padding: 25px;
+    display: flex; flex-direction: column;
+    min-width: 700px; width: 100%; 
+    background-color: white; border-radius: 5px;
+}
+
+form{
+    margin-top: 20px; 
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr); gap: 15px;
+}
+
+.field{
+    display: flex; flex-direction: column;
+    font-size: 18px; 
+}
+
+input{
+    border-radius: 5px; border: 1px solid #ccc;
+    height: 45px;  width: 100%;
+}
+
+input:focus{
+    outline: none;  border-color: #9b59b6;
+    transition: all 0.3s ease;
+} 
+
+label{
+    margin-bottom: 7px;
+}
+
+.radio{
+    display: flex; flex-direction: row; justify-content: space-evenly;
+}
+
+.radio_label{
+    display: flex; flex-direction: row; align-items: center;
+    gap: 10px;
+}
+
+.bt{
+    font-size: 19px; border: none;
+    height: 45px; cursor: pointer;
+    border-radius: 5px; color: white; 
+    background: linear-gradient(135deg, #71b7e6, #9b59b6);
+}
+
+.bt:hover{
+    background: linear-gradient(-135deg, #71b7e6, #9b59b6);
+}
